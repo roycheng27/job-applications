@@ -213,5 +213,86 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "sambanova-systems|ml-infrastructure-engineer-intern|san-jose-ca": {
+    "company": "SambaNova Systems",
+    "role": "ML Infrastructure Engineer Intern",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1Jp?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-28",
+    "status": "tailored"
+  },
+  "asml|ai-engineer-co-op|san-jose-ca": {
+    "company": "ASML",
+    "role": "AI Engineer Co-op",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1KW?s=z",
+    "source": "vanshb03-offseason",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-28",
+    "status": "tailored"
+  },
+  "siemens|agentic-analytics-data-intern|united-states": {
+    "company": "Siemens",
+    "role": "Agentic Analytics Data Intern",
+    "location": "United States",
+    "link": "https://go.vansh.nyc/1Ll?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-28",
+    "status": "tailored"
+  },
+  "scout-ai|ai-engineer-aiml|sunnyvale-ca": {
+    "company": "Scout AI",
+    "role": "AI Engineer (AI/ML)",
+    "location": "Sunnyvale, CA",
+    "link": "https://go.vansh.nyc/1K3?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-28",
+    "status": "tailored"
+  },
+  "google|software-engineering-intern|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineering Intern",
+    "location": "Mountain View, CA",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-11-28",
+    "status": "tailored"
+  },
+  "palantir|software-engineer-intern|new-york-ny": {
+    "company": "Palantir",
+    "role": "Software Engineer Intern",
+    "location": "New York, NY",
+    "link": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-11-28",
+    "status": "tailored"
+  },
+  "hudson-river-trading|software-engineering-intern|new-york-ny": {
+    "company": "Hudson River Trading",
+    "role": "Software Engineering Intern",
+    "location": "New York, NY",
+    "link": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-11-28",
+    "status": "tailored"
+  },
+  "imc-trading|machine-learning-research-intern|chicago-il": {
+    "company": "IMC Trading",
+    "role": "Machine Learning Research Intern",
+    "location": "Chicago, IL",
+    "link": "https://job-boards.eu.greenhouse.io/imc/jobs/4616246101",
+    "source": "sndsh404",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-28",
+    "status": "skipped",
+    "reason": "masters_required"
   }
 }
