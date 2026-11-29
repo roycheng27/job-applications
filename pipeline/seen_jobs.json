@@ -213,5 +213,86 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "imc-trading|machine-learning-research-intern|chicago-il": {
+    "company": "IMC Trading",
+    "role": "Machine Learning Research Intern",
+    "location": "Chicago, IL",
+    "link": "https://careers.imc.com/us/en/job/REQ-03710",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-29",
+    "status": "skipped",
+    "reason": "phd_required"
+  },
+  "google|software-engineering-intern-bs|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineering Intern (BS)",
+    "location": "Mountain View, CA",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-11-29",
+    "status": "tailored"
+  },
+  "sambanova-systems|new-grad-ai-performance-engineer|san-jose-ca": {
+    "company": "SambaNova Systems",
+    "role": "New Grad: AI Performance Engineer",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1HY?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-29",
+    "status": "tailored"
+  },
+  "applied-materials|ai-engineer-data-scientist|santa-clara-ca": {
+    "company": "Applied Materials",
+    "role": "AI Engineer / Data Scientist",
+    "location": "Santa Clara, CA",
+    "link": "https://go.vansh.nyc/1Lx?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-29",
+    "status": "tailored"
+  },
+  "palantir|new-grad-forward-deployed-software-engineer-commercial|chicago-il": {
+    "company": "Palantir",
+    "role": "New Grad: Forward Deployed Software Engineer, Commercial",
+    "location": "Chicago, IL",
+    "link": "https://go.vansh.nyc/U4?s=A",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-11-29",
+    "status": "tailored"
+  },
+  "d-e-shaw|software-developer-intern|new-york-ny": {
+    "company": "D.E. Shaw",
+    "role": "Software Developer Intern",
+    "location": "New York, NY",
+    "link": "https://www.deshaw.com/careers/software-developer-intern-new-york-summer-2027-5894",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-11-29",
+    "status": "tailored"
+  },
+  "scout-ai|new-grad-2027-ai-engineer|sunnyvale-ca": {
+    "company": "Scout AI",
+    "role": "New Grad 2027: AI Engineer",
+    "location": "Sunnyvale, CA",
+    "link": "https://go.vansh.nyc/1K3?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-29",
+    "status": "tailored"
+  },
+  "citi|markets-analyst-intern-quantitative-analysis|new-york-ny": {
+    "company": "Citi",
+    "role": "Markets Analyst Intern, Quantitative Analysis",
+    "location": "New York, NY",
+    "link": "https://go.vansh.nyc/1LL?s=y",
+    "source": "vanshb03",
+    "field": "DA-DS",
+    "first_seen": "2026-11-29",
+    "status": "tailored"
   }
 }
