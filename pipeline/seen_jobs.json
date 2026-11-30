@@ -213,5 +213,86 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "google|software-engineering-intern-bs|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineering Intern BS",
+    "location": "Mountain View, CA",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/128548782577369798",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-11-30",
+    "status": "tailored"
+  },
+  "amazon|front-end-engineer-new-grad|seattle-wa": {
+    "company": "Amazon",
+    "role": "New Grad Front-End Engineer",
+    "location": "Seattle, WA",
+    "link": "https://www.amazon.jobs/en/jobs/2860302/front-end-engineer-new-grad",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-11-30",
+    "status": "tailored"
+  },
+  "asml|ai-engineer-co-op|san-jose-ca": {
+    "company": "ASML",
+    "role": "AI Engineer Co-op",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1KW",
+    "source": "vanshb03-offseason",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-30",
+    "status": "tailored"
+  },
+  "scout-ai|ai-engineer-ai-ml-and-agent-harnessing|sunnyvale-ca": {
+    "company": "Scout AI",
+    "role": "New Grad 2027: AI Engineer, AI/ML and Agent Harnessing",
+    "location": "Sunnyvale, CA",
+    "link": "https://go.vansh.nyc/1K3",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-30",
+    "status": "tailored"
+  },
+  "hudson-river-trading|software-engineering-internship-c-or-python|new-york-ny": {
+    "company": "Hudson River Trading",
+    "role": "Software Engineering Internship (C++ or Python), Summer 2027",
+    "location": "New York, NY",
+    "link": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-11-30",
+    "status": "tailored"
+  },
+  "five-rings|software-developer-intern|new-york-ny": {
+    "company": "Five Rings",
+    "role": "Summer Intern 2027 — Software Developer",
+    "location": "New York, NY",
+    "link": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-11-30",
+    "status": "tailored"
+  },
+  "gusto|software-engineer-intern|new-york-ny-san-francisco-ca": {
+    "company": "Gusto",
+    "role": "Software Engineer Intern (Summer 2027)",
+    "location": "New York, NY / San Francisco, CA",
+    "link": "https://go.vansh.nyc/1Ms",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-11-30",
+    "status": "tailored"
+  },
+  "imc-trading|machine-learning-research-intern|chicago-il": {
+    "company": "IMC Trading",
+    "role": "Machine Learning Research Intern",
+    "location": "Chicago, IL",
+    "link": "https://careers.imc.com/us/en/job/REQ-03629/Machine-Learning-Research-Internship",
+    "source": "sndsh404",
+    "field": "AI-MLE",
+    "first_seen": "2026-11-30",
+    "status": "skipped",
+    "reason": "graduation_mismatch"
   }
 }
