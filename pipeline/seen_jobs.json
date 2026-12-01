@@ -213,5 +213,119 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "tiktok|new-grad-2027-machine-learning-engineer-tiktok-recommendation|san-jose-ca": {
+    "company": "TikTok",
+    "role": "New Grad 2027: Machine Learning Engineer, TikTok Recommendation",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/15X",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-01",
+    "status": "tailored"
+  },
+  "tiktok|new-grad-2027-machine-learning-engineer-e-commerce-recommendation-search-alliance|seattle-wa": {
+    "company": "TikTok",
+    "role": "New Grad 2027: Machine Learning Engineer (E-Commerce Recommendation/Search Alliance)",
+    "location": "Seattle, WA",
+    "link": "https://go.vansh.nyc/161",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-01",
+    "status": "tailored"
+  },
+  "moloco|machine-learning-engineer-intern|redwood-city-ca": {
+    "company": "Moloco",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Redwood City, CA",
+    "link": "https://go.vansh.nyc/1NU",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-01",
+    "status": "tailored"
+  },
+  "google|software-engineer-intern-bs-summer-2027|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineer Intern, BS, Summer 2027",
+    "location": "Mountain View, CA",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/85564713261245126",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-12-01",
+    "status": "tailored"
+  },
+  "bytedance|new-grad-2027-software-engineer-cis|san-jose-ca": {
+    "company": "ByteDance",
+    "role": "New Grad 2027: Software Engineer, CIS",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1Nq",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-01",
+    "status": "tailored"
+  },
+  "gusto|software-engineer-intern|san-francisco-ca": {
+    "company": "Gusto",
+    "role": "Software Engineer Intern",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc/1Ms",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-01",
+    "status": "tailored"
+  },
+  "uber-freight|software-engineer-intern|san-francisco-ca": {
+    "company": "Uber Freight",
+    "role": "Software Engineer Intern",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc/1Nb",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-01",
+    "status": "tailored"
+  },
+  "tiktok|research-scientist-intern-2027|san-jose-ca": {
+    "company": "TikTok",
+    "role": "Research Scientist Intern 2027",
+    "location": "San Jose, CA",
+    "link": "",
+    "source": "sndsh404",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-01",
+    "status": "skipped",
+    "reason": "phd_required"
+  },
+  "applied-materials|machine-learning-engineer-new-grad|santa-clara-ca": {
+    "company": "Applied Materials",
+    "role": "Machine Learning Engineer New Grad",
+    "location": "Santa Clara, CA",
+    "link": "",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-01",
+    "status": "skipped",
+    "reason": "masters_required"
+  },
+  "nvidia|deep-learning-software-intern-kernel-libraries|santa-clara-ca": {
+    "company": "NVIDIA",
+    "role": "Deep Learning Software Intern, Kernel Libraries",
+    "location": "Santa Clara, CA",
+    "link": "",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-01",
+    "status": "skipped",
+    "reason": "masters_required"
+  },
+  "perplexity-ai|member-of-technical-staff|san-francisco-ca": {
+    "company": "Perplexity AI",
+    "role": "Member of Technical Staff",
+    "location": "San Francisco, CA",
+    "link": "",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-01",
+    "status": "skipped",
+    "reason": "too_senior"
   }
 }
