@@ -213,5 +213,76 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "google|software-engineering-intern-bs|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineering Intern, BS",
+    "location": "Mountain View, CA",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-12-02",
+    "status": "tailored"
+  },
+  "openai|new-grad-2027-software-engineer-applied-emerging-talent|san-francisco-ca": {
+    "company": "OpenAI",
+    "role": "New Grad 2027: Software Engineer, Applied Emerging Talent",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc/KF?s=A",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-02",
+    "status": "tailored"
+  },
+  "meta|software-engineer|menlo-park-ca": {
+    "company": "Meta",
+    "role": "Software Engineer",
+    "location": "Menlo Park, CA",
+    "link": "https://go.vansh.nyc/l9?s=A",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-02",
+    "status": "tailored"
+  },
+  "atlassian|new-grad-2027-machine-learning-engineer|seattle-wa": {
+    "company": "Atlassian",
+    "role": "New Grad 2027: Machine Learning Engineer",
+    "location": "Seattle, WA",
+    "link": "https://go.vansh.nyc/1tW?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-02",
+    "status": "tailored",
+    "note": "F1/J1 not eligible per JD"
+  },
+  "tiktok|machine-learning-engineer-intern-data-global-e-commerce-search|san-jose-ca": {
+    "company": "TikTok",
+    "role": "Machine Learning Engineer Intern, Data-Global E-Commerce-Search",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1ym?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-02",
+    "status": "tailored"
+  },
+  "stripe|new-grad-2027-software-engineer|san-francisco-ca": {
+    "company": "Stripe",
+    "role": "New Grad 2027: Software Engineer",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc/No?s=A",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-02",
+    "status": "tailored"
+  },
+  "match-group|machine-learning-engineer-intern|palo-alto-ca": {
+    "company": "Match Group",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Palo Alto, CA",
+    "link": "https://go.vansh.nyc/1kl?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-02",
+    "status": "tailored"
   }
 }
