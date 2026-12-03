@@ -213,5 +213,75 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "lazard|ai-engineer-intern|new-york-ny": {
+    "company": "Lazard",
+    "role": "AI Engineer Intern",
+    "location": "New York, NY",
+    "link": "https://go.vansh.nyc/1Rt",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-03",
+    "status": "tailored"
+  },
+  "qualitest|ai-data-center-of-excellence-intern|santa-clara-ca": {
+    "company": "Qualitest",
+    "role": "AI & Data Center of Excellence Intern",
+    "location": "Santa Clara, CA",
+    "link": "https://go.vansh.nyc/1Pz",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-03",
+    "status": "tailored"
+  },
+  "google|software-engineering-intern-bs|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineering Intern, BS",
+    "location": "Mountain View, CA",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-12-03",
+    "status": "tailored"
+  },
+  "nvidia|backend-compiler-engineer|santa-clara-ca": {
+    "company": "NVIDIA",
+    "role": "Backend Compiler Engineer",
+    "location": "Santa Clara, CA",
+    "link": "https://go.vansh.nyc/1Ps",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-03",
+    "status": "tailored"
+  },
+  "applied-intuition|software-integration-engineer|sunnyvale-ca": {
+    "company": "Applied Intuition",
+    "role": "Software Integration Engineer",
+    "location": "Sunnyvale, CA",
+    "link": "https://go.vansh.nyc/1PL",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-03",
+    "status": "tailored"
+  },
+  "palantir|forward-deployed-software-engineer-intern-us-government|washington-dc": {
+    "company": "Palantir",
+    "role": "Forward Deployed Software Engineer Intern, US Government",
+    "location": "Washington, DC",
+    "link": "https://go.vansh.nyc/1PJ",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-03",
+    "status": "tailored"
+  },
+  "rivian|software-engineer-intern-connected-systems|palo-alto-ca": {
+    "company": "Rivian",
+    "role": "Software Engineer Intern, Connected Systems",
+    "location": "Palo Alto, CA",
+    "link": "https://go.vansh.nyc/1PM",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-03",
+    "status": "tailored"
   }
 }
