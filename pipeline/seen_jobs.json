@@ -213,5 +213,86 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "nvidia|applied-ai-engineer-hardware-infrastructure-intern|santa-clara-ca": {
+    "company": "NVIDIA",
+    "role": "Applied AI Engineer Intern, Hardware Infrastructure",
+    "location": "Santa Clara, CA",
+    "link": "https://go.vansh.nyc (blocked in cloud session)",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-04",
+    "status": "tailored"
+  },
+  "paypal|machine-learning-engineer-intern|san-jose-ca": {
+    "company": "PayPal",
+    "role": "Machine Learning Engineer Intern",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc (blocked in cloud session)",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-04",
+    "status": "tailored"
+  },
+  "microsoft|data-scientist-intern-core-ai|redmond-wa": {
+    "company": "Microsoft",
+    "role": "Data Scientist Intern, Core AI",
+    "location": "Redmond, WA",
+    "link": "https://go.vansh.nyc (blocked in cloud session)",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-04",
+    "status": "tailored"
+  },
+  "google|software-engineering-intern|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineering Intern",
+    "location": "Mountain View, CA",
+    "link": "https://go.vansh.nyc (blocked in cloud session)",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-04",
+    "status": "tailored"
+  },
+  "openai|software-engineer-applied-emerging-talent|san-francisco-ca": {
+    "company": "OpenAI",
+    "role": "Software Engineer, Applied Emerging Talent",
+    "location": "San Francisco, CA",
+    "link": "https://jobs.ashbyhq.com/openai (inferred; direct link unreachable)",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-04",
+    "status": "tailored"
+  },
+  "stripe|software-engineer-new-grad|san-francisco-ca": {
+    "company": "Stripe",
+    "role": "Software Engineer, New Grad",
+    "location": "San Francisco, CA",
+    "link": "https://stripe.com/jobs (inferred; direct link unreachable)",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-04",
+    "status": "tailored"
+  },
+  "figma|software-engineer-full-stack|san-francisco-ca": {
+    "company": "Figma",
+    "role": "Software Engineer, Full Stack",
+    "location": "San Francisco, CA",
+    "link": "https://boards.greenhouse.io/figma (inferred; direct link unreachable)",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-04",
+    "status": "tailored"
+  },
+  "waymo|software-engineer-intern-multiverse|san-francisco-ca": {
+    "company": "Waymo",
+    "role": "Software Engineer Intern, Multiverse",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc (blocked in cloud session)",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-04",
+    "status": "skipped",
+    "reason": "masters_required"
   }
 }
