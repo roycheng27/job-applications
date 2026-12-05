@@ -213,5 +213,86 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "paypal|machine-learning-engineer|san-jose-ca": {
+    "company": "PayPal",
+    "role": "Machine Learning Engineer",
+    "location": "San Jose, CA",
+    "link": "https://careers.pypl.com/ (JD inferred)",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-05",
+    "status": "tailored"
+  },
+  "nvidia|applied-ai-engineer-hardware-infrastructure|santa-clara-ca": {
+    "company": "NVIDIA",
+    "role": "Applied AI Engineer, Hardware Infrastructure",
+    "location": "Santa Clara, CA",
+    "link": "https://nvidia.wd5.myworkdayjobs.com/ (JD inferred)",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-05",
+    "status": "tailored"
+  },
+  "mckinstry|ai-software-development-intern|seattle-wa": {
+    "company": "McKinstry",
+    "role": "AI Software Development Intern",
+    "location": "Seattle, WA",
+    "link": "https://go.vansh.nyc/1SQ (JD inferred)",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-05",
+    "status": "tailored"
+  },
+  "google|software-engineering-intern|multiple-us": {
+    "company": "Google",
+    "role": "Software Engineering Intern",
+    "location": "Multiple US",
+    "link": "https://careers.google.com/jobs/ (JD inferred)",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-05",
+    "status": "tailored"
+  },
+  "palantir|software-engineer-intern|new-york-ny": {
+    "company": "Palantir",
+    "role": "Software Engineer Intern",
+    "location": "New York, NY",
+    "link": "https://jobs.lever.co/palantir/ (JD inferred)",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-05",
+    "status": "tailored"
+  },
+  "amazon|software-development-engineer-aws-neuron|seattle-wa": {
+    "company": "Amazon",
+    "role": "Software Development Engineer, AWS Neuron",
+    "location": "Seattle, WA",
+    "link": "https://amazon.jobs/ (JD inferred)",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-05",
+    "status": "tailored"
+  },
+  "bank-of-america|quantitative-data-analyst|new-york-ny": {
+    "company": "Bank of America",
+    "role": "Quantitative Data Analyst",
+    "location": "New York, NY",
+    "link": "https://careers.bankofamerica.com/ (JD inferred)",
+    "source": "vanshb03",
+    "field": "DA-DS",
+    "first_seen": "2026-12-05",
+    "status": "tailored"
+  },
+  "imc-trading|machine-learning-research-intern|chicago-il": {
+    "company": "IMC Trading",
+    "role": "Machine Learning Research Intern",
+    "location": "Chicago, IL",
+    "link": "https://careers.imc.com/ (JD inferred)",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-05",
+    "status": "skipped",
+    "reason": "phd_required"
   }
 }
