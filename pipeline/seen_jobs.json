@@ -213,5 +213,86 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "nvidia|finance-ai-engineering-intern|santa-clara-ca": {
+    "company": "NVIDIA",
+    "role": "Finance AI Engineering Intern",
+    "location": "Santa Clara, CA",
+    "link": "https://go.vansh.nyc/1Eh?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-06",
+    "status": "tailored"
+  },
+  "amazon|software-development-engineer-intern-machine-learningautomated-reasoning|seattle-wa": {
+    "company": "Amazon",
+    "role": "Software Development Engineer Intern, Machine Learning/Automated Reasoning",
+    "location": "Seattle, WA",
+    "link": "https://go.vansh.nyc/10y?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-06",
+    "status": "tailored"
+  },
+  "apple|machine-learning-and-artificial-intelligence-undergrad-intern|united-states": {
+    "company": "Apple",
+    "role": "Machine Learning and Artificial Intelligence Undergrad Intern",
+    "location": "United States",
+    "link": "https://go.vansh.nyc/19Z?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-06",
+    "status": "tailored"
+  },
+  "nvidia|deep-learning-intern|santa-clara-ca": {
+    "company": "NVIDIA",
+    "role": "Deep Learning Intern",
+    "location": "Santa Clara, CA",
+    "link": "https://go.vansh.nyc/12j?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-06",
+    "status": "tailored"
+  },
+  "tesla|machine-learning-engineer-intern-factory-software|fremont-ca": {
+    "company": "Tesla",
+    "role": "Machine Learning Engineer Intern, Factory Software",
+    "location": "Fremont, CA",
+    "link": "https://go.vansh.nyc/1aC?s=z",
+    "source": "vanshb03-offseason",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-06",
+    "status": "tailored"
+  },
+  "tiktok|machine-learning-engineer-intern-data-global-e-commerce-search|san-jose-ca": {
+    "company": "TikTok",
+    "role": "Machine Learning Engineer Intern, Data-Global E-Commerce-Search",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1ym?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-06",
+    "status": "tailored"
+  },
+  "tiktok|data-science-intern-tiktok-live|san-jose-ca": {
+    "company": "TikTok",
+    "role": "Data Science Intern, TikTok LIVE",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/17O?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-06",
+    "status": "tailored"
+  },
+  "microsoft|research-intern-aimachine-learning-numerics-efficiency|redmond-wa-mountain-view-ca": {
+    "company": "Microsoft",
+    "role": "Research Intern, AI/Machine Learning Numerics & Efficiency",
+    "location": "Redmond, WA, Mountain View, CA",
+    "link": "https://go.vansh.nyc/1vj?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-06",
+    "status": "skipped",
+    "reason": "masters_required"
   }
 }
