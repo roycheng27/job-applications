@@ -213,5 +213,75 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "pinterest|software-engineer-intern-ai-enablement|san-francisco-ca": {
+    "company": "Pinterest",
+    "role": "Software Engineer Intern, AI Enablement",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc/1U7?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-07",
+    "status": "tailored"
+  },
+  "paypal|machine-learning-engineer|san-jose-ca": {
+    "company": "PayPal",
+    "role": "Machine Learning Engineer",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1RZ?s=A",
+    "source": "sndsh404",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-07",
+    "status": "tailored"
+  },
+  "moloco|machine-learning-engineer-intern|redwood-city-ca": {
+    "company": "Moloco",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Redwood City, CA",
+    "link": "https://go.vansh.nyc/1NU?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-07",
+    "status": "tailored"
+  },
+  "microsoft|software-engineer-coreai|redmond-wa": {
+    "company": "Microsoft",
+    "role": "Software Engineer, CoreAI",
+    "location": "Redmond, WA",
+    "link": "https://go.vansh.nyc/1TU?s=A",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-12-07",
+    "status": "tailored"
+  },
+  "amazon|software-engineer-intern|san-francisco-ca": {
+    "company": "Amazon",
+    "role": "Software Engineer Intern",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc/1T7?s=y",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-07",
+    "status": "tailored"
+  },
+  "palantir|forward-deployed-software-engineer-intern|washington-dc": {
+    "company": "Palantir Technologies",
+    "role": "Forward Deployed Software Engineer Intern, US Government",
+    "location": "Washington, DC",
+    "link": "https://go.vansh.nyc/1PQ?s=y",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-07",
+    "status": "tailored"
+  },
+  "cme-group|data-and-analytics-intern|chicago-il": {
+    "company": "CME Group",
+    "role": "Data and Analytics Intern",
+    "location": "Chicago, IL",
+    "link": "https://go.vansh.nyc/1TO?s=y",
+    "source": "vanshb03",
+    "field": "DA-DS",
+    "first_seen": "2026-12-07",
+    "status": "tailored"
   }
 }
