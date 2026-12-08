@@ -213,5 +213,97 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "samsung-semiconductor|generative-ai-software-engineer-intern|san-jose-ca": {
+    "company": "Samsung Semiconductor",
+    "role": "Generative AI Software Engineer Intern",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/samsung-genai-swe-intern",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-08",
+    "status": "tailored"
+  },
+  "g2|ai-engineering-intern|chicago-il": {
+    "company": "G2",
+    "role": "AI Engineering Intern",
+    "location": "Chicago, IL",
+    "link": "https://go.vansh.nyc/g2-ai-engineering-intern",
+    "source": "vanshb03-offseason",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-08",
+    "status": "tailored"
+  },
+  "milliman-cmh-health|ai-product-engineer-intern|remote-us": {
+    "company": "Milliman CMH Health",
+    "role": "AI Product Engineer Intern",
+    "location": "Remote, US",
+    "link": "https://go.vansh.nyc/milliman-ai-product-engineer-intern",
+    "source": "vanshb03-offseason",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-08",
+    "status": "tailored"
+  },
+  "lucid-motors|it-ai-engineering-intern|newark-ca": {
+    "company": "Lucid Motors",
+    "role": "IT AI Engineering Intern",
+    "location": "Newark, CA",
+    "link": "https://go.vansh.nyc/lucid-motors-it-ai-engineering-intern",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-08",
+    "status": "tailored"
+  },
+  "pinterest|software-engineer-intern-ai-enablement|san-francisco-ca": {
+    "company": "Pinterest",
+    "role": "Software Engineer Intern, AI Enablement",
+    "location": "San Francisco, CA",
+    "link": "https://www.weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-ai-enablement",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-08",
+    "status": "tailored"
+  },
+  "bytedance|software-engineer-intern-infra-distributed-storage|san-jose-ca": {
+    "company": "ByteDance",
+    "role": "Software Engineer Intern, Infra (Distributed Storage)",
+    "location": "San Jose, CA",
+    "link": "https://jobs.bytedance.com/campus",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-08",
+    "status": "tailored"
+  },
+  "google|software-engineer-intern-bs|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineer Intern (BS)",
+    "location": "Mountain View, CA",
+    "link": "https://careers.google.com/jobs/results/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-12-08",
+    "status": "tailored"
+  },
+  "waymo|software-engineer-intern-ml|mountain-view-ca": {
+    "company": "Waymo",
+    "role": "Software Engineer Intern, ML",
+    "location": "Mountain View, CA",
+    "link": "https://go.vansh.nyc/waymo-ml-intern",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-08",
+    "status": "skipped",
+    "reason": "masters_required"
+  },
+  "xpeng|research-scientist-intern-foundation-models|remote-us": {
+    "company": "XPENG",
+    "role": "Research Scientist Intern, Foundation Models",
+    "location": "Remote, US",
+    "link": "https://go.vansh.nyc/xpeng-research-scientist-intern",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-08",
+    "status": "skipped",
+    "reason": "masters_required"
   }
 }
