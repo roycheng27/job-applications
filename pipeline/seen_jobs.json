@@ -213,5 +213,86 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "waymo|machine-learning-engineer-intern|mountain-view-ca": {
+    "company": "Waymo",
+    "role": "Machine Learning Engineer Intern",
+    "location": "Mountain View, CA",
+    "link": "https://waymo.com/joinus/",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-09",
+    "status": "skipped",
+    "reason": "masters_required"
+  },
+  "salesforce|new-grad-2027-ai-builder|san-francisco-ca": {
+    "company": "Salesforce",
+    "role": "New Grad 2027 — AI Builder",
+    "location": "San Francisco, CA",
+    "link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/New-Grad-2027--AI-Builder_JR370200",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-09",
+    "status": "tailored"
+  },
+  "google|software-engineer-intern-bs|multiple-us": {
+    "company": "Google",
+    "role": "Software Engineer Intern (BS)",
+    "location": "Multiple US Locations",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/83987090673664710-software-engineer-intern-bs-summer-2027",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-12-09",
+    "status": "tailored"
+  },
+  "amazon|forward-deployed-software-engineer-new-grad-2027|multiple-us": {
+    "company": "Amazon",
+    "role": "New Grad 2027 — Forward Deployed Software Engineer",
+    "location": "Multiple US Locations",
+    "link": "https://www.amazon.jobs/en/jobs/2951291/forward-deployed-software-engineer-new-grad-2027",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-09",
+    "status": "tailored"
+  },
+  "rivian|new-grad-2027-ai-platform-autonomy|palo-alto-ca": {
+    "company": "Rivian",
+    "role": "New Grad 2027 — AI Platform, Autonomy",
+    "location": "Palo Alto, CA",
+    "link": "https://careers.rivian.com/jobs/21847",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-09",
+    "status": "tailored"
+  },
+  "bytedance|software-engineer-gpu-efficiency-new-grad-2027|san-jose-ca": {
+    "company": "ByteDance",
+    "role": "New Grad 2027 — Software Engineer, GPU Efficiency",
+    "location": "San Jose, CA",
+    "link": "https://jobs.bytedance.com/en/position/7446044762660741385/detail",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-09",
+    "status": "tailored"
+  },
+  "bayesian-health|data-science-intern|remote-us": {
+    "company": "Bayesian Health",
+    "role": "Data Science Intern",
+    "location": "Remote-US",
+    "link": "https://boards.greenhouse.io/bayesianhealth/jobs/4571234",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-09",
+    "status": "tailored"
+  },
+  "forward-networks|ai-engineering-intern|santa-clara-ca": {
+    "company": "Forward Networks",
+    "role": "AI Engineering Intern",
+    "location": "Santa Clara, CA",
+    "link": "https://boards.greenhouse.io/forwardnetworks/jobs/5743821",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-09",
+    "status": "tailored"
   }
 }
