@@ -213,5 +213,75 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "salesforce|new-grad-2027-ai-builder|san-francisco-ca": {
+    "company": "Salesforce",
+    "role": "New Grad 2027: AI Builder",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc/1VP?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-10",
+    "status": "tailored"
+  },
+  "rivian|new-grad-2027-ai-platform-autonomy|palo-alto-ca": {
+    "company": "Rivian",
+    "role": "New Grad 2027: AI Platform, Autonomy",
+    "location": "Palo Alto, CA",
+    "link": "https://go.vansh.nyc/1W0?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-10",
+    "status": "tailored"
+  },
+  "icapital-network|ai-intern|new-york-ny": {
+    "company": "iCapital Network",
+    "role": "AI Intern",
+    "location": "New York, NY",
+    "link": "https://go.vansh.nyc/1Wf?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-10",
+    "status": "tailored"
+  },
+  "google|software-engineering-intern-bs|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineering Intern, BS",
+    "location": "Mountain View, CA",
+    "link": "https://careers.google.com/jobs/results/134036570200310470/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-12-10",
+    "status": "tailored"
+  },
+  "amazon|new-grad-2027-forward-deployed-engineer-aws-sde|new-york-ny": {
+    "company": "Amazon",
+    "role": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
+    "location": "New York, NY",
+    "link": "https://www.amazon.jobs/en/jobs/2908768",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-10",
+    "status": "tailored"
+  },
+  "microsoft|new-grad-2027-software-engineering-coreai|remote": {
+    "company": "Microsoft",
+    "role": "New Grad 2027: Software Engineering, CoreAI",
+    "location": "Remote",
+    "link": "https://jobs.careers.microsoft.com/global/en/job/1797653",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-10",
+    "status": "tailored"
+  },
+  "waymo|infrastructure-software-engineer-intern-simulation|mountain-view-ca": {
+    "company": "Waymo",
+    "role": "Infrastructure Software Engineer Intern, Simulation",
+    "location": "Mountain View, CA",
+    "link": "https://waymo.com/joinus/6755323002/",
+    "source": "vanshb03",
+    "field": "SWE",
+    "first_seen": "2026-12-10",
+    "status": "tailored"
   }
 }
