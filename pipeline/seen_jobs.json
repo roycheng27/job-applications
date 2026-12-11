@@ -213,5 +213,75 @@
     "first_seen": "2026-06-24",
     "status": "skipped",
     "reason": "graduation_mismatch"
+  },
+  "salesforce|new-grad-2027-ai-builder|san-francisco-ca": {
+    "company": "Salesforce",
+    "role": "New Grad 2027: AI Builder",
+    "location": "San Francisco, CA",
+    "link": "https://go.vansh.nyc/1VP?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-11",
+    "status": "tailored"
+  },
+  "microsoft|new-grad-2027-software-engineering-coreai|remote": {
+    "company": "Microsoft",
+    "role": "New Grad 2027: Software Engineering, CoreAI",
+    "location": "Remote",
+    "link": "https://go.vansh.nyc/1TU?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-11",
+    "status": "tailored"
+  },
+  "paypal|new-grad-2027-machine-learning-engineer|san-jose-ca": {
+    "company": "PayPal",
+    "role": "New Grad 2027: Machine Learning Engineer",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/1RZ?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-11",
+    "status": "tailored"
+  },
+  "tiktok|new-grad-2027-machine-learning-engineer-ads-signal-and-measurement|san-jose-ca": {
+    "company": "TikTok",
+    "role": "New Grad 2027: Machine Learning Engineer, Ads Signal & Measurement",
+    "location": "San Jose, CA",
+    "link": "https://go.vansh.nyc/15U?s=A",
+    "source": "cvrve",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-11",
+    "status": "tailored"
+  },
+  "the-clearing-house|data-and-ai-intern|new-york-ny": {
+    "company": "The Clearing House",
+    "role": "Data & AI Intern",
+    "location": "New York, NY",
+    "link": "https://go.vansh.nyc/1Yk?s=y",
+    "source": "vanshb03",
+    "field": "AI-MLE",
+    "first_seen": "2026-12-11",
+    "status": "tailored"
+  },
+  "google|software-engineering-intern-bs|mountain-view-ca": {
+    "company": "Google",
+    "role": "Software Engineering Intern, BS (Summer 2027)",
+    "location": "Mountain View, CA",
+    "link": "https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/",
+    "source": "sndsh404",
+    "field": "SWE",
+    "first_seen": "2026-12-11",
+    "status": "tailored"
+  },
+  "amazon|new-grad-2027-forward-deployed-engineer-aws-sde|arlington-va": {
+    "company": "Amazon",
+    "role": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
+    "location": "Arlington, VA",
+    "link": "https://go.vansh.nyc/1W8?s=A",
+    "source": "cvrve",
+    "field": "SWE",
+    "first_seen": "2026-12-11",
+    "status": "tailored"
   }
 }
